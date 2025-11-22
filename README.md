@@ -48,3 +48,6 @@ This project explores the visualization of **Neo-Brutalist interior design** usi
 ![P1O2](P3O2.jpg)
 ![P1O3](P3O3.jpg)
 ![P1O4](P3O4.jpg)
+
+## Note
+All settings use a ratio of 16:9 with width of 1920 px and height of 1080 px. There is an image reference providede for all the prompts.
